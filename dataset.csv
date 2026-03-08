@@ -1,0 +1,56 @@
+description,parameters,return_type,library,keywords,param_count,function_name
+Adds two integers,int a int b,int,MathUtils,add sum arithmetic,2,addNumbers
+Subtracts second integer from first,int a int b,int,MathUtils,subtract minus arithmetic,2,subtractNumbers
+Multiplies two integers,int a int b,int,MathUtils,multiply product arithmetic,2,multiplyNumbers
+Divides first number by second,int a int b,float,MathUtils,divide arithmetic division,2,divideNumbers
+Calculates modulus of two integers,int a int b,int,MathUtils,mod remainder arithmetic,2,calculateModulus
+Calculates factorial of a number,int n,int,MathUtils,factorial recursion math,1,calculateFactorial
+Checks if number is prime,int n,boolean,MathUtils,prime number check,1,isPrimeNumber
+Calculates power of number,double base int exp,double,MathUtils,power exponent math,2,calculatePower
+Finds square root of number,double n,double,MathUtils,sqrt root math,1,calculateSquareRoot
+Calculates average of array,int arr,float,ArrayUtils,average mean array,1,calculateAverage
+Finds maximum value in array,int arr,int,ArrayUtils,max largest array,1,findMaxValue
+Finds minimum value in array,int arr,int,ArrayUtils,min smallest array,1,findMinValue
+Sorts array in ascending order,int arr,int,ArrayUtils,sort ascending array,1,sortArray
+Sorts array in descending order,int arr,int,ArrayUtils,sort descending array,1,sortArrayDescending
+Search element in array,int arr int key,int,ArrayUtils,search array element,2,searchElement
+Removes duplicate elements from array,int arr,int,ArrayUtils,remove duplicate array,1,removeDuplicates
+Merges two arrays,int arr1 int arr2,int,ArrayUtils,merge arrays combine,2,mergeArrays
+Checks if array contains element,int arr int value,boolean,ArrayUtils,contains array search,2,arrayContains
+Reverses array,int arr,int,ArrayUtils,reverse array elements,1,reverseArray
+Counts number of elements in array,int arr,int,ArrayUtils,count array length,1,countElements
+Reverses a string,String text,String,StringUtils,reverse string text,1,reverseString
+Checks if string is palindrome,String text,boolean,StringUtils,palindrome reverse string,1,isPalindrome
+Counts words in string,String text,int,StringUtils,count words string,1,countWords
+Converts string to uppercase,String text,String,StringUtils,uppercase string convert,1,toUpperCase
+Converts string to lowercase,String text,String,StringUtils,lowercase string convert,1,toLowerCase
+Trims whitespace from string,String text,String,StringUtils,trim whitespace string,1,trimString
+Checks if string contains substring,String text String sub,boolean,StringUtils,contains substring string,2,stringContains
+Replaces substring in string,String text String old String new,String,StringUtils,replace substring string,3,replaceSubstring
+Splits string by delimiter,String text String delimiter,String,StringUtils,split string delimiter,2,splitString
+Joins array of strings,String arr String delimiter,String,StringUtils,join string array,2,joinStrings
+Validates email address,String email,boolean,ValidationUtils,email validation check,1,validateEmail
+Validates phone number,String phone,boolean,ValidationUtils,phone validation check,1,validatePhoneNumber
+Checks if string is numeric,String text,boolean,ValidationUtils,numeric string check,1,isNumeric
+Checks if password is strong,String password,boolean,ValidationUtils,password strength validation,1,validatePassword
+Converts Celsius to Fahrenheit,float c,float,TempUtils,convert temperature,1,convertCelsiusToFahrenheit
+Converts Fahrenheit to Celsius,float f,float,TempUtils,convert temperature,1,convertFahrenheitToCelsius
+Converts kilometers to miles,float km,float,ConversionUtils,convert distance,1,convertKmToMiles
+Converts miles to kilometers,float miles,float,ConversionUtils,convert distance,1,convertMilesToKm
+Generates random number,int min int max,int,RandomUtils,random number generate,2,generateRandomNumber
+Generates random string,int length,String,RandomUtils,random string generate,1,generateRandomString
+Gets current timestamp,,long,DateUtils,time current timestamp,0,getCurrentTimestamp
+Formats date to string,Date date String format,String,DateUtils,date format convert,2,formatDate
+Parses string to date,String dateStr String format,Date,DateUtils,date parse convert,2,parseDate
+Reads file content,String path,String,FileUtils,file read content,1,readFile
+Writes content to file,String path String content,boolean,FileUtils,file write save,2,writeFile
+Deletes file,String path,boolean,FileUtils,file delete remove,1,deleteFile
+Checks if file exists,String path,boolean,FileUtils,file exists check,1,fileExists
+Sends HTTP GET request,String url,HttpResponse,NetworkService,http request api,1,sendGetRequest
+Sends HTTP POST request,String url String body,HttpResponse,NetworkService,http request api,2,sendPostRequest
+Downloads file from URL,String url String path,boolean,NetworkService,download file network,2,downloadFile
+Uploads file to server,String url String path,boolean,NetworkService,upload file network,2,uploadFile
+Encodes string to Base64,String text,String,EncodingUtils,base64 encode string,1,encodeBase64
+Decodes Base64 string,String encoded,String,EncodingUtils,base64 decode string,1,decodeBase64
+Encrypts text using AES,String text String key,String,CryptoUtils,encryption aes security,2,encryptAES
+Decrypts AES encrypted text,String cipher String key,String,CryptoUtils,decryption aes security,2,decryptAES
